@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+dataset/
+models/
+*.pth
+*.pt
+.env
+.vscode/
+__MACOSX/
+.DS_Store

@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+
+# Dataset
+dataset/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Generated outputs
+outputs/
+
+# Large trained model files
+models/*.pth
+
+# Temporary files
+*.tmp
+*.log
