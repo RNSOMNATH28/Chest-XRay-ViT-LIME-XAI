@@ -1,12 +1,6 @@
 
 # Chest X-Ray Pneumonia Detection Using ViT and LIME
 
-![Python](https://img.shields.io/badge/Python-3.x-blue)
-![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-orange)
-![Vision Transformer](https://img.shields.io/badge/Model-Vision%20Transformer-green)
-![XAI](https://img.shields.io/badge/Explainable%20AI-LIME-purple)
-![Status](https://img.shields.io/badge/Status-Research%20Project-success)
-
 ## Project Overview
 
 This project presents an Explainable Artificial Intelligence (XAI) framework for pneumonia classification using chest X-ray images.
